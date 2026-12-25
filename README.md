@@ -22,8 +22,6 @@
 | Project | Description | Stack |
 |---|---|---|
 | [MacBridge](https://github.com/CDRchickenpasty/MacBridge) | Experimental Apple Silicon compatibility layer for x86-64 Linux — ARM64 userspace binary translation plus macOS API reimplementation. | C · Linux |
-| [cine-cli](https://github.com/CDRchickenpasty/cine-cli) | Lightweight Linux movie CLI for openly licensed films, with fzf, MPV, subtitles and resume. | Shell |
-| [HabitTracker](https://github.com/CDRchickenpasty/HabitTracker) | A pomodoro habit tracker. | TypeScript |
 
 ## Currently building
 
