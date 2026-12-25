@@ -22,12 +22,12 @@
 | Project | Description | Stack |
 |---|---|---|
 | [MacBridge](https://github.com/CDRchickenpasty/MacBridge) | Experimental Apple Silicon compatibility layer for x86-64 Linux — ARM64 userspace binary translation plus macOS API reimplementation. | C · Linux |
-| Stainless Linux | Independently assembled x86-64 Linux desktop built from pinned Debian packages, with Limine (BIOS + UEFI), runit, a read-only compressed root and Btrfs data. | Ruby · C |
+| [Stainless Linux](https://github.com/CDRchickenpasty/stainless-linux) | Independently assembled x86-64 Linux desktop built from pinned Debian packages, with Limine (BIOS + UEFI), runit, a read-only compressed root and Btrfs data. | Ruby · C |
 
 ## Currently building
 
 - **[MacBridge](https://github.com/CDRchickenpasty/MacBridge)** — ARM64 userspace binary translation plus macOS API reimplementation for x86-64 Linux.
-- **Stainless Linux** — in development.
+- **[Stainless Linux](https://github.com/CDRchickenpasty/stainless-linux)** — in development.
 
 ## Toolbox
 
