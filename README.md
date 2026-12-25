@@ -28,7 +28,7 @@
 ## Currently building
 
 - **[MacBridge](https://github.com/CDRchickenpasty/MacBridge)** — ARM64 userspace binary translation plus macOS API reimplementation for x86-64 Linux.
-- **Stainless Linux** — fully functional, with all features working 100%.
+- **Stainless Linux** — in development.
 
 ## Toolbox
 
